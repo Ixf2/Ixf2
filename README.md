@@ -7,7 +7,16 @@
 <table>
 <tr>
 <td align="center" valign="middle" width="200">
-<img src="https://preview.redd.it/im-just-being-funny-with-the-lineup-trumpet-v0-mtjtt3shlcvb1.jpeg?width=746&amp;auto=webp&amp;s=9b888376c77ca26f6e90a34d6a130b958e2f569c" width="160" height="160" alt="El meme que me representa" />
+<td align="center" valign="middle" width="250">
+  <img
+    src="https://preview.redd.it/im-just-being-funny-with-the-lineup-trumpet-v0-mtjtt3shlcvb1.jpeg?width=746&amp;auto=webp&amp;s=9b888376c77ca26f6e90a34d6a130b958e2f569c"
+    width="220"
+    height="220"
+    alt="El meme que me representa"
+  />
+  <br />
+  <strong>Ixf</strong>
+</td>
 <br /><strong>Ixf</strong>
 </td>
 <td valign="middle">
