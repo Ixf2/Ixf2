@@ -4,28 +4,24 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=24&amp;duration=2700&amp;pause=1500&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=46&amp;lines=Hola%2C+soy+Ixf.%3BHi%2C+I%E2%80%99m+Ixf.%3B%F0%9F%90%89+UMBRA+%C2%B7+Web+%2B+Android" alt="Hola, soy Ixf · UMBRA para web y Android" />
 </p>
 
-<table>
-<tr>
-<td align="center" valign="middle" width="200">
-<td align="center" valign="middle" width="250">
-  <img
-    src="https://preview.redd.it/im-just-being-funny-with-the-lineup-trumpet-v0-mtjtt3shlcvb1.jpeg?width=746&amp;auto=webp&amp;s=9b888376c77ca26f6e90a34d6a130b958e2f569c"
-    width="220"
-    height="220"
-    alt="El meme que me representa"
-  />
-  <br />
-  <strong>Ixf</strong>
-</td>
-<br /><strong>Ixf</strong>
-</td>
-<td valign="middle">
-<p><strong>Hi, I'm Joana. You can call me Ixf!</strong><br />
-I'm in my second year of Multiplatform Application Development (DAM). After studying computer systems and networks, I wanted to see what happens on both sides of a request. My latest project lets me follow a character from an Android screen all the way to a database.</p>
-<p><strong>¡Hola! Soy Joana, pero puedes llamarme Ixf.</strong><br />
-Estudio 2.º de Desarrollo de Aplicaciones Multiplataforma. Vengo de Sistemas Microinformáticos y Redes, y me gusta descubrir qué pasa cuando una app le pide datos a un servidor. Con UMBRA puedo seguir ese recorrido desde que toco un personaje en Android hasta la consulta en MariaDB.</p>
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle" width="240">
+      <img src="https://preview.redd.it/im-just-being-funny-with-the-lineup-trumpet-v0-mtjtt3shlcvb1.jpeg?width=746&amp;auto=webp&amp;s=9b888376c77ca26f6e90a34d6a130b958e2f569c" width="220" height="220" alt="El meme que me representa" />
+      <br />
+      <strong>Ixf</strong>
+    </td>
+    <td valign="middle">
+      <p>
+        <strong>Hi, I'm Joana. You can call me Ixf!</strong><br />
+        I'm in my second year of Multiplatform Application Development (DAM). After studying computer systems and networks, I wanted to see what happens on both sides of a request. My latest project lets me follow a character from an Android screen all the way to a database.
+      </p>
+      <p>
+        <strong>¡Hola! Soy Joana, pero puedes llamarme Ixf.</strong><br />
+        Estudio 2.º de Desarrollo de Aplicaciones Multiplataforma. Vengo de Sistemas Microinformáticos y Redes, y me gusta descubrir qué pasa cuando una app le pide datos a un servidor. Con UMBRA puedo seguir ese recorrido desde que toco un personaje en Android hasta la consulta en MariaDB.
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
