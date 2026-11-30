@@ -1,86 +1,85 @@
+<h1 align="center">👋 Joana · Ixf</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=24&amp;duration=2700&amp;pause=1500&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=46&amp;lines=Hola%2C+soy+Ixf.%3BHi%2C+I%E2%80%99m+Ixf.%3B%F0%9F%90%89+UMBRA+%C2%B7+Web+%2B+Android" alt="Hola, soy Ixf · UMBRA para web y Android" />
+</p>
+
 <table>
 <tr>
-<td valign="top" style="padding-right: 80px;">
-
-# 👋 Hi, I'm Joana (but you can call me Ixf)
-
-I'm a curious **Software Development student** passionate about technology, automation, and exploring how things work behind the scenes.  
-Currently diving deep into **Backend Development**, **System Administration**, and **Automation**, while enjoying learning a bit of everything on the way 🚀  
-
-💻 I really enjoy programming across different platforms and I'm eager to start creating my first programs!  
-😄 Known for being very funny, passionate, and loving memes!  
-📚 I'm **self-taught** and love learning about everything new!  
-
+<td align="center" valign="middle" width="200">
+<img src="https://preview.redd.it/im-just-being-funny-with-the-lineup-trumpet-v0-mtjtt3shlcvb1.jpeg?width=746&amp;auto=webp&amp;s=9b888376c77ca26f6e90a34d6a130b958e2f569c" width="160" height="160" alt="El meme que me representa" />
+<br /><strong>Ixf</strong>
 </td>
-<td valign="top">
-
-<img src="[https://preview.redd.it/im-just-being-funny-with-the-lineup-trumpet-v0-mtjtt3shlcvb1.jpeg?width=746&auto=webp&s=9b888376c77ca26f6e90a34d6a130b958e2f569c]" alt="Yo divertida" width="200"/>
-
+<td valign="middle">
+<p><strong>Hi, I'm Joana. You can call me Ixf!</strong><br />
+I'm in my second year of Multiplatform Application Development (DAM). After studying computer systems and networks, I wanted to see what happens on both sides of a request. My latest project lets me follow a character from an Android screen all the way to a database.</p>
+<p><strong>¡Hola! Soy Joana, pero puedes llamarme Ixf.</strong><br />
+Estudio 2.º de Desarrollo de Aplicaciones Multiplataforma. Vengo de Sistemas Microinformáticos y Redes, y me gusta descubrir qué pasa cuando una app le pide datos a un servidor. Con UMBRA puedo seguir ese recorrido desde que toco un personaje en Android hasta la consulta en MariaDB.</p>
 </td>
 </tr>
----
-
-# 👋 Hola, soy Joana (pero puedes llamarme Ixf)
-
-Soy una **estudiante de Desarrollo de Software** curiosa y apasionada por la tecnología, la automatización y por descubrir cómo funcionan las cosas detrás del código.  
-Actualmente me estoy adentrando en el mundo del **Desarrollo Backend**, la **Administración de Sistemas** y la **Automatización**, disfrutando de aprender un poco de todo en el camino 🚀  
-
-💻 Me gusta mucho la programación en las diferentes multiplataformas y estoy deseando empezar a crear mis primeros programas.  
-😄 Se me conoce por ser muy graciosa, apasionada y por gustarme mucho los memes.  
-📚 Soy **autodidacta** y me gusta aprender de todo.
+</table>
 
 ---
 
-## 💼 About Me / Sobre mí
+## 🎯 Career interests / Objetivo profesional
 
-🎓 **Student of Multiplatform Programming** — constantly exploring tools and technologies to build reliable and functional solutions.  
-📘 Certified in **Web Development with Python** by **IBM SkillsBuild**.  
-🐍 Certified in **Basic Python Programming** by **SEPE (Spain)**.  
-🧩 Completed the course **“Introduction to Programming: Python (A)” – IBM SkillsBuild (October–December)**.  
-🧠 Always looking to understand not only how to code, but also how systems connect and automate together.  
-📚 I'm **self-taught** and love learning about everything new!  
+**EN** · I'm looking for a work placement from late February to May 2027 as part of my DAM programme. I'd like to work with a team that builds Java backends or Android apps. I especially enjoy tracing how data moves through an application and figuring out where a problem starts.
 
-🎓 **Estudiante de Programación Multiplataforma** — explorando constantemente herramientas y tecnologías para crear soluciones confiables y funcionales.  
-📘 Certificada en **Desarrollo Web con Python** por **IBM SkillsBuild**.  
-🐍 Certificada en **Programación Básica en Python** por el **SEPE (España)**.  
-🧩 Curso completado: **“Iniciación a la Programación: Python (A)” – IBM SkillsBuild (octubre–diciembre)**.  
-🧠 Siempre busco entender no solo cómo programar, sino también cómo los sistemas se conectan y se automatizan entre sí.  
-📚 Soy **autodidacta** y me gusta aprender de todo.
+**ES** · Busco prácticas de DAM (FCT) de finales de febrero a mayo de 2027. Me gustaría incorporarme a un equipo que desarrolle aplicaciones Android o servicios backend con Java. Disfruto especialmente siguiendo el recorrido de los datos para localizar el origen de un fallo.
 
 ---
 
-## 🧰 Technical Skills / Habilidades Técnicas
+## 🐉 UMBRA · Featured project / Proyecto destacado
 
-### 💻 Programming & Scripting / Programación y Scripting
-![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?logo=powershell&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-F89820?logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+**EN** · UMBRA is my coursework project for managing role-playing characters on the web and Android. In the Android app, I can create a character, edit its story and choose whether to make it public. Both clients use the same Spring Boot backend.
 
-### 🌐 Web Development / Desarrollo Web
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+**ES** · UMBRA es mi proyecto de DAM para gestionar personajes de rol desde la web y Android. En la app puedo crear un personaje, editar su historia y decidir si quiero hacerlo público. Ambos clientes se conectan al mismo backend en Spring Boot.
 
-### 🧩 Tools & Learning / Herramientas y Aprendizaje
-![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white)
-![IBM SkillsBuild](https://img.shields.io/badge/-IBM_SkillsBuild-054ADA?logo=ibm&logoColor=white)
-![Tkinter](https://img.shields.io/badge/-Tkinter-FFDD00?logo=python&logoColor=black)
+| Component / Componente | What I worked on / Qué he trabajado |
+| --- | --- |
+| [Web · React + Vite](https://github.com/Ixf2/UMBRAJoanaRamirez/tree/develop) | Responsive layouts, keyboard navigation and ES/EN with i18next.<br />Diseño adaptable, navegación con teclado e interfaz bilingüe con i18next. |
+| [Backend · Java + Spring Boot](https://github.com/Ixf2/UmbraBackendJoanaRam-rez) | A REST API and character, user and category mappings with JPA, Hibernate and MariaDB.<br />API REST y mapeo de personajes, usuarios y categorías con JPA, Hibernate y MariaDB. |
+| [Android · Java + XML](https://github.com/Ixf2/UMBRAAndroid/tree/develop) | Character lists with RecyclerView, detail screens and CRUD operations through Retrofit.<br />Listados con RecyclerView, pantallas de detalle y operaciones de creación, consulta, edición y borrado con Retrofit. |
 
----
+### 🔍 Selected work / Detalles de implementación
 
-## 🌱 Currently Learning / Actualmente Aprendiendo
-
-- Backend architecture and automation / Arquitectura backend y automatización  
-- Server management basics / Fundamentos de administración de servidores  
-- Building desktop tools with Python & Tkinter / Creación de herramientas de escritorio con Python y Tkinter  
-- Improving my PowerShell scripting skills / Mejorando mis habilidades con PowerShell  
+| Area / Área | In practice / En la práctica |
+| --- | --- |
+| **Data integrity / Integridad de datos** | I added a unique constraint on email addresses and checked existing records for duplicates with SQL.<br />Añadí una restricción de unicidad al correo de los usuarios y comprobé con SQL si había duplicados entre los registros existentes. |
+| **Android** | I connected the emulator to my local API with `adb reverse` and tested the list, detail and edit screens against the backend.<br />Conecté el emulador a mi API local con `adb reverse` y probé las pantallas de listado, detalle y edición con el backend en ejecución. |
+| **Web performance / Rendimiento web** | Converting UMBRA’s castle background from PNG to WebP reduced the image from about **2.4 MB to 145 KB**.<br />Al convertir el fondo del castillo de PNG a WebP, reduje el peso de esa imagen de **2,4 MB a 145 KB**. |
 
 ---
 
-## ⚡ Fun Fact / Dato Curioso
+<h2 align="center">🧰 Technical skills / Habilidades técnicas</h2>
 
-I believe that **understanding systems is like solving a big puzzle** — and each new language or tool is just another piece that helps build something greater 🧩  
+<p align="center">
+  <img src="./tecnologias.svg" width="640" alt="Web: React, Vite, JavaScript, HTML y CSS. Backend: Java, Spring Boot e Hibernate. Android Studio, Java, XML y Retrofit. Datos: SQLite, MariaDB y SQL. Automatización: Python y PowerShell." />
+</p>
 
-Creo que **entender los sistemas es como resolver un gran rompecabezas** — y cada nuevo lenguaje o herramienta es solo otra pieza que ayuda a construir algo más grande 🧩
+- **Java & SQL** · Coordinating threads with `synchronized` and `wait/notifyAll`, writing joins and subqueries, and modelling relationships with foreign keys.<br />
+  Coordinación de hilos con `synchronized` y `wait/notifyAll`, consultas con JOIN y subconsultas, y relaciones mediante claves foráneas.
 
+- **Web** · HTML, CSS and JavaScript. I use Lighthouse and the Network panel to measure page loads and compare image sizes after converting PNGs to WebP.<br />
+  HTML, CSS y JavaScript. Uso Lighthouse y el panel Red para medir la carga y comparar el peso de las imágenes al pasar de PNG a WebP.
 
+- **Python & PowerShell** · Desktop tools with Tkinter, SQLite and scripting for everyday tasks.<br />
+  Herramientas de escritorio con Tkinter, SQLite y scripts para automatizar tareas cotidianas.
+
+---
+
+## 🎓 Courses / Formación complementaria
+
+| Provider / Entidad | Course / Curso |
+| --- | --- |
+| IBM SkillsBuild | Web Development with Python / Desarrollo web con Python |
+| SEPE | Basic Python Programming / Programación básica en Python |
+| IBM SkillsBuild | Introduction to Programming: Python (A) / Iniciación a la programación: Python (A) |
+
+---
+
+## 🌱 Currently learning / Sigo aprendiendo
+
+**EN** · I'm exploring backend architecture, server administration and automation with PowerShell. I like learning on my own, solving puzzles and finding the perfect meme for the occasion. 🧩
+
+**ES** · Sigo profundizando en arquitectura backend, administración de servidores y automatización con PowerShell. Me gusta aprender por mi cuenta, resolver rompecabezas y encontrar el meme perfecto para cada ocasión. 🧩
